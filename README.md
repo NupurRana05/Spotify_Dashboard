@@ -1,16 +1,24 @@
 Spotify Global Songs Dashboard – Power BI
 
 Introduction
+
 Music streaming platforms like Spotify generate massive amounts of data every day.
 This project focuses on transforming Spotify Global Top Songs data into meaningful insights using Power BI.
 The goal of this dashboard is not just visualization, but storytelling through data — understanding artist performance, song trends, listener preferences, and release strategies in a clear and interactive way.
 
 Objective of the Dashboard
+
 The main objectives of this project are:
+
 • To analyze global song popularity trends
+
 • To identify top-performing artists and songs
+
 • To understand the impact of song duration and explicit content
+
+
 • To compare album types (single, album, compilation)
+
 • To design a Spotify-inspired professional dashboard for analytics portfolio
 
 
@@ -95,16 +103,26 @@ Line charts are ideal for trend analysis, helping understand market stability an
 Key Insights from the Dashboard
 
 • A small group of artists dominate global popularity
+
 • Most successful songs fall within 3–5 minutes duration
+
 • Explicit content has a strong presence in global charts
+
 • Singles outperform albums in chart visibility
+
 • Popularity trends show high competition with frequent fluctuations
+
 
 Tools & Skills Used
 
 • Power BI
+
 • DAX Measures
+
 • Data Modeling
+
 • Data Visualization
+
 • UI/UX Dashboard Design
+
 • Data Storytelling
