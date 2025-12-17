@@ -1,4 +1,4 @@
-Spotify Global Songs Dashboard – Power BI
+<img width="1302" height="720" alt="Screenshot 2025-12-17 021929" src="https://github.com/user-attachments/assets/6c815589-269c-437f-b675-550512272c25" />Spotify Global Songs Dashboard – Power BI
 
 Introduction
 
